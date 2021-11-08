@@ -34,3 +34,34 @@ Items given to players with `/si give` or `/si sell` commands also replace any p
 
 ### ShopGuiPlus
 You can set ServerItem items on ShopGuiPlus shops, to do that you need to put `serverItem: <your serveritem id>` inside the configuration files
+
+### Hook into ItemEdit
+As of 0.96.1.11 Towny can be accessed via the jitpack.io repo.
+
+If you use Maven you may enter the text below into your pom.xml file:
+```
+  <repositories>
+	<repository>
+	    <id>jitpack.io</id>
+	    <url>https://jitpack.io</url>
+	</repository>
+  </repositories>
+  <dependencies>
+	<dependency>
+	    <groupId>com.github.emanondev</groupId>
+	    <artifactId>ItemEdit</artifactId>
+	    <version>2.17</version>
+	    <scope>provided</scope>
+	</dependency>
+  </dependencies>  
+```
+Alternatively, if you are using Gradle, you may copy the text below into your gradle.build file:
+```
+repositories {
+    maven { url = 'https://jitpack.io' }
+}
+
+dependencies {
+    compileOnly 'com.github.emanondev:ItemEdit:2.17'
+}
+```
