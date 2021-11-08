@@ -24,3 +24,13 @@
 
 ### /ItemEditImport
  Command to import items saved on other plugins, for migration purpose
+
+## External Plugins support
+### Vault
+When Vault is installed with an economy provider `/serveritem` command allow to sell/buy registered items with `/si sell` and `/si buy`
+
+### PlaceholderApi
+Items given to players with `/si give` or `/si sell` commands also replace any placeholder inside item name or lore
+
+### ShopGuiPlus
+You can set ServerItem items on ShopGuiPlus shops, to do that you need to put `serverItem: <your serveritem id>` inside the configuration files
