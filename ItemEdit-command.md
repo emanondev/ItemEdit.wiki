@@ -139,6 +139,10 @@ Additional permissions:
 ## /ie repaircost \<level\>
 Description: Sets base anvil repair cost for item in your hand  
 Permission: itemedit.itemedit.repaircost  
+Additional permissions:  
+| **Permission** | **Purpose** |
+|---|---|
+| itemedit.itemedit.repaircost.without_durability | When false allow to set a repair cost only if the item has durability |
 
 ## /ie skullowner \<text\>
 Description: Sets skull owner, skull skin should also update when placed  
