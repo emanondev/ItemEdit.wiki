@@ -33,7 +33,19 @@ When Vault is installed with an economy provider `/serveritem` command allow to 
 Items given to players with `/si give` or `/si sell` commands also replace any placeholder inside item name or lore
 
 ### ShopGuiPlus
-You can set ServerItem items on ShopGuiPlus shops, to do that you need to put `serverItem: <your serveritem id>` inside the configuration files
+You can set ServerItem items on ShopGuiPlus shops, to do that you need to put `serveritem: <your serveritem id>` inside the configuration files
+```
+    1:
+      type: item
+      item:
+        serveritem: my_serveritem_id
+        quantity: 1
+      buyPrice: 80
+      sellPrice: 20
+      slot: 34
+```
+### MythicMobs
+
 
 ### Hook into ItemEdit
 As of 0.96.1.11 Towny can be accessed via the jitpack.io repo.
