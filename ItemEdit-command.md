@@ -2,7 +2,6 @@
 Default aliases: /itemedit, /ie  
 Description: This command allow you to efficiently change the property of your items  
 
-# Subcommands:
 ## /ie rename \<text\>
 Description: Rename the item in your hand  
 Permission: itemedit.itemedit.rename  
