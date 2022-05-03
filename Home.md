@@ -1,6 +1,4 @@
-# ItemEdit wiki
-
-### How to install:
+## How to install:
 1. Get the jar file from [spigot resource page](https://www.spigotmc.org/resources/itemtag-1-8-x-1-17-x.89634/)
 2. Place the file on your plugins folder of your server
 3. Restart your server
@@ -97,3 +95,8 @@ dependencies {
 JitPack [link](https://jitpack.io/#emanondev/ItemEdit)
 
 You can get Server Items provider with `ItemEdit.get().getServerStorage()` where all serveritems are stored [ServerStorage.java](https://github.com/emanondev/ItemEdit/blob/master/src/main/java/emanondev/itemedit/storage/ServerStorage.java)
+
+## Links
+* [Discord](https://discord.gg/w5HVCDPtRp)
+* [Spigot](https://www.spigotmc.org/resources/40993/)
+* [Donations](https://www.paypal.com/paypalme/FlavioLiponi/)
