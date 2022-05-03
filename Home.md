@@ -1,4 +1,4 @@
-## How to install:
+## How to install
 1. Get the jar file from [spigot resource page](https://www.spigotmc.org/resources/itemtag-1-8-x-1-17-x.89634/)
 2. Place the file on your plugins folder of your server
 3. Restart your server
