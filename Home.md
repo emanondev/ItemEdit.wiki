@@ -7,50 +7,66 @@
 
 ## Commands
  All the commands provide tab complete support and most of feedback messages are also clickable and hoverable
-### /ItemEdit
- Command to edit the item in your hand<br>
- Aliases: /ie
+* [/ItemEdit](https://github.com/emanondev/ItemEdit/wiki/ItemEdit-command) (/ie)<br>
+ Edit the item in your hand<br>
 
-### /ServerItem
- Command to keep a registry of items, saved items are accessible to any player with permission to use this command and also to console<br>
- Aliases: /si
+* /ServerItem (/si)<br>
+ Keep a registry of items, saved items are accessible to any player with permission to use this command and also to console<br>
 
-### /ItemStorage
- Command to keep a **private** registry of items, saved items are accessible only to the owner<br>
- Aliases: /is
+* /ItemStorage (/is)<br>
+ Keep a **private** registry of items, saved items are accessible only to the owner<br>
 
-### /ItemEditReload
- Command to reload the configuration files withouth reloading the whole server
+* /ItemEditReload<br>
+ Reload the configuration files withouth reloading the whole server
 
-### /ItemEditImport
- Command to import items saved on other plugins, for migration purpose
+* /ItemEditImport<br>
+ Import items saved on other plugins (for migration purpose)
 
 ## External Plugins support
-### Vault
-When Vault is installed with an economy provider `/serveritem` command allow to sell/buy registered items with `/si sell` and `/si buy`
+* Vault<br>
+When Vault is installed with an economy provider `/serveritem` command allow to sell/buy registered items with `/si sell`, `/si buy` and `/si sellall`
 
-### PlaceholderApi
+* PlaceholderApi<br>
 Items given to players with `/si give` or `/si sell` commands also replace any placeholder inside item name or lore
 
-### ShopGuiPlus
-You can set ServerItem items on ShopGuiPlus shops, to do that you need to put `serveritem: <your serveritem id>` inside the configuration files
+* ShopGuiPlus<br>
+You can set ServerItem items on ShopGuiPlus [shops](https://docs.brcdev.net/#/shopgui/shops-items-setup), put `serveritem: <your serveritem id>` inside your shop file as on this example
 ```
     1:
       type: item
       item:
-        serveritem: my_serveritem_id
+        serveritem: <my_serveritem_id>
         quantity: 1
       buyPrice: 80
       sellPrice: 20
       slot: 34
 ```
-### MythicMobs
+* MythicMobs<br>
+You can use ServerItem(s) inside as Drops on both mobs and drop tables or on skill to drop the item<br>
+[Drop](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Items/Drops) sintax:
+```
+- 'serveritem{id=<your_id>;amount=[amount=1]} <amount> <chance>'
+```
+  [Skill](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/Start) sintax:
+```
+- 'dropserveritem{id=gold;amount=[amount=1],chance=[chance=1],amountmax=[maximus amont=amount}} @targeter{options=value} ~onTrigger =/</> HealthModifier
+```
+<br>
+Example of drop:
 
+```
+- 'serveritem{id=gold;amount=2} 1 1'
+```
 
-### Hook into ItemEdit
-As of 0.96.1.11 Towny can be accessed via the jitpack.io repo.
+Example of skill:
+```
+- 'dropserveritem{id=gold;amount=5,chance=0.5,amountmax=[maximus amont=amount}} @Self ~onDamaged <50%'
+```
 
-If you use Maven you may enter the text below into your pom.xml file:
+## API 
+Hooking into ItemEdit
+
+If you use Maven put the following text into your pom.xml file:
 ```
   <repositories>
 	<repository>
@@ -67,7 +83,8 @@ If you use Maven you may enter the text below into your pom.xml file:
 	</dependency>
   </dependencies>  
 ```
-Alternatively, if you are using Gradle, you may copy the text below into your gradle.build file:
+
+If you use Gradle put the following text into your gradle.build file:
 ```
 repositories {
     maven { url = 'https://jitpack.io' }
@@ -77,3 +94,6 @@ dependencies {
     compileOnly 'com.github.emanondev:ItemEdit:2.17'
 }
 ```
+JitPack [link](https://jitpack.io/#emanondev/ItemEdit)
+
+You can get Server Items provider with `ItemEdit.get().getServerStorage()` where all serveritems are stored [ServerStorage.java](https://github.com/emanondev/ItemEdit/blob/master/src/main/java/emanondev/itemedit/storage/ServerStorage.java)
