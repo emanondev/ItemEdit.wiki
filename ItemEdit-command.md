@@ -1,4 +1,3 @@
-# ItemEdit
 Default aliases: /itemedit, /ie  
 Description: This command allow you to efficiently change the property of your items  
 
