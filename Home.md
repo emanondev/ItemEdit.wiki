@@ -47,7 +47,7 @@ You can use ServerItem(s) inside as Drops on both mobs and drop tables or on ski
 ```
   [Skill](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/Start) sintax:
 ```
-- 'dropserveritem{id=gold;amount=[amount=1],chance=[chance=1],amountmax=[maximus amont=amount}} @targeter{options=value} ~onTrigger =/</> HealthModifier
+- 'dropserveritem{id=<your_id>;amount=[amount=1],chance=[chance=1],amountmax=[maximus amont=amount}} @targeter{options=value} ~onTrigger =/</> HealthModifier
 ```
 <br>
 Example of drop:
