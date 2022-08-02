@@ -21,13 +21,24 @@
  Import items saved on other plugins (for migration purpose)
 
 ## External Plugins support
-* Vault<br>
+* **Vault**<br>
 When Vault is installed with an economy provider `/serveritem` command allow to sell/buy registered items with `/si sell`, `/si buy` and `/si sellall`
 
-* PlaceholderApi<br>
+* **PlaceholderApi**<br>
 Items given to players with `/si give` or `/si sell` commands also replace any placeholder inside item name or lore
 
-* ShopGuiPlus<br>
+You can also use ItemEdit placeholders to display how many items of a kind the player has on a specific slot or inside inventory / equipment<br>
+`%itemedit_amount_<{itemid}>_[{slot}]_[{player}]%`<br>
+`<{itemid}>` for item id on serveritem<br>
+`[{slot}]` for the slot where the item should be counted, by default inventory<br>
+(Allowed values: inventory, equip, inventoryandequip, hand, offhand, head, chest, legs, feet)<br>
+`[{player}]` for the player, by default self<br>
+examples: <br>
+`%itemedit_amount_{my_item_id}%` -> shows how many of "my_item_id" i have inside of my inventory (equipment excluded)<br>
+`%itemedit_amount_{special_sword}_{offhand}%` -> shows how many of "special_sword" i have on my offhand<br>
+`%itemedit_amount_{newton_apple}_{head}_{newton}%` -> shows how many of "newton_apple" the player newton has on his head equipment slot<br>
+
+* **ShopGuiPlus**<br>
 You can set ServerItem items on ShopGuiPlus [shops](https://docs.brcdev.net/#/shopgui/shops-items-setup), put `serveritem: <your serveritem id>` inside your shop file as on this example
 ```
     1:
@@ -39,7 +50,7 @@ You can set ServerItem items on ShopGuiPlus [shops](https://docs.brcdev.net/#/sh
       sellPrice: 20
       slot: 34
 ```
-* MythicMobs<br>
+* **MythicMobs**<br>
 You can use ServerItem(s) inside as Drops on both mobs and drop tables or on skill to drop the item<br>
 [Drop](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Items/Drops) sintax:
 ```
