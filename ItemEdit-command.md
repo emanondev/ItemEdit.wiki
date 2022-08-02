@@ -76,10 +76,18 @@ Permission: itemedit.itemedit.booktype
 Requires: Server Version 1.10+
 
 ## /ie color \<red\> \<green\> \<blue\>
-Description: Change the color of the item in your hand (works on leather armor, potions, tipped arrows...)  
+Description: Change the color of the item in your hand (works on leather armor, firework stars, potions, tipped arrows...)  
   Red green and blue also know as RGB are the amount of color you want to use, see [this](https://www.google.com/search?client=firefox-b-d&q=rgb+color+picker)  
 Permission: itemedit.itemedit.color  
 Requires: Server Version 1.11+ to apply color on Potions and Tipped arrows  
+
+Additional permissions:  
+| **Permission** | **Purpose** |
+|---|---|
+| itemedit.itemedit.color.leather | Allow editing leather color |
+| itemedit.itemedit.color.potion | Allow editing potion color |
+| itemedit.itemedit.color.tipped_arrow | Allow editing tipped arrow color |
+| itemedit.itemedit.color.firework_star | Allow editing firework star color |
 
 ## /ie compass \<set/clear\>  
 Description: Sets your location as pointed by the compass or clear current compass location  
