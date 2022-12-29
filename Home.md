@@ -20,6 +20,9 @@
 * /ItemEditImport<br>
  Import items saved on other plugins (for migration purpose)
 
+* /ItemEditInfo<br>
+ Shows information abouth the plugin and platform (for bug report purpose)
+
 ## External Plugins support
 * **Vault**<br>
 When Vault is installed with an economy provider `/serveritem` command allow to sell/buy registered items with `/si sell`, `/si buy` and `/si sellall`
