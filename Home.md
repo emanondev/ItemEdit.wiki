@@ -15,7 +15,7 @@
  Keep a **private** registry of items, saved items are accessible only to the owner<br>
 
 * /ItemEditReload<br>
- Reload the configuration files withouth reloading the whole server
+ Reload the configuration files without reloading the whole server
 
 * /ItemEditImport<br>
  Import items saved on other plugins (for migration purpose)
